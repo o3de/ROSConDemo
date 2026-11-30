@@ -23,7 +23,7 @@ class GlobalOrchestrationSM(StateMachine):
     gathering = State('Gathering')
     finishing = State('Finishing')
     # This state may be removed if the simulation is restarted upon completion.
-    terminating = State('Terminating')
+    terminating = State('Terminating', final=True)
 
     run = start.to(waiting)
     await_start = waiting.to(waiting)
