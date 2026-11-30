@@ -32,7 +32,7 @@ docker build -t roscon_demo -f Dockerfile .
 **Note**
 The above command installs the O3DE 2605 SDK from a pre-built `.deb` package and downloads the required Gems (`ROS2`, `ROS2Controllers`, `ROS2Sensors`, `LevelGeoreferencing`) from the canonical O3DE Gem repository. The ROSConDemo project is cloned from GitHub. See the Advanced Options section below for more information.
 
-The build process may take over two hours depending on the hardware resource and network connectivity of the machine used to build the image.
+The build takes roughly 15 minutes on a modern desktop machine; it may take longer depending on the hardware resources and network connectivity of the machine used to build the image.
 
 
 ## Running the Docker Image
@@ -110,6 +110,20 @@ source /data/workspace/kraken_nav/install/setup.bash
 ```
 
 From this docker terminal, you will be able to run the demo scenario described in the [main README file](https://github.com/o3de/ROSConDemo/blob/development/README.md#running-the-demo-scenario)
+
+### Running multiple navigation stacks in one container
+
+Each navigation stack starts around 20 ROS 2 processes. By default, CycloneDDS limits the number of DDS participants per container, so starting a second navigation stack (or any further `ros2` command) in the same container fails with:
+
+```
+Failed to find a free participant index for domain 0
+```
+
+Either run each navigation stack in a separate container, or raise the limit by setting the following variable in every terminal of the container before running any `ros2` command:
+
+```
+export CYCLONEDDS_URI='<CycloneDDS><Domain><Discovery><ParticipantIndex>auto</ParticipantIndex><MaxAutoParticipantIndex>120</MaxAutoParticipantIndex></Discovery></Domain></CycloneDDS>'
+```
 
 
 ## Advanced Options

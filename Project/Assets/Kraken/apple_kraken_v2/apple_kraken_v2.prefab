@@ -3793,112 +3793,6 @@
                 }
             }
         },
-        "Entity_[207318915465040]": {
-            "Id": "Entity_[207318915465040]",
-            "Name": "Debug",
-            "Components": {
-                "Component_[10093848080380997327]": {
-                    "$type": "EditorVisibilityComponent",
-                    "Id": 10093848080380997327
-                },
-                "Component_[11175121201173585080]": {
-                    "$type": "EditorOnlyEntityComponent",
-                    "Id": 11175121201173585080
-                },
-                "Component_[13019395747643197444]": {
-                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
-                    "Id": 13019395747643197444,
-                    "Parent Entity": "Entity_[49624638919053]"
-                },
-                "Component_[14373249753094738440]": {
-                    "$type": "EditorColliderComponent",
-                    "Id": 14373249753094738440,
-                    "ColliderConfiguration": {
-                        "CollisionLayer": {
-                            "Index": 1
-                        },
-                        "CollisionGroupId": {
-                            "GroupId": "{BE28E146-905B-44E2-BB05-2CA6CE7B4BE7}"
-                        },
-                        "MaterialSlots": {
-                            "Slots": [
-                                {
-                                    "Name": "Entire object"
-                                }
-                            ]
-                        }
-                    },
-                    "ShapeConfiguration": {
-                        "ShapeType": 0,
-                        "Sphere": {
-                            "Radius": 0.05000000074505806
-                        }
-                    }
-                },
-                "Component_[16272049984670614162]": {
-                    "$type": "EditorLockComponent",
-                    "Id": 16272049984670614162
-                },
-                "Component_[17622040488620010506]": {
-                    "$type": "EditorEntitySortComponent",
-                    "Id": 17622040488620010506
-                },
-                "Component_[3266432004800697983]": {
-                    "$type": "EditorDisabledCompositionComponent",
-                    "Id": 3266432004800697983,
-                    "DisabledComponents": {
-                        "Component_[1622581209164351781]": {
-                            "$type": "EditorSphereShapeComponent",
-                            "Id": 1622581209164351781,
-                            "SphereShape": {
-                                "Configuration": {
-                                    "Radius": 0.05000000074505806
-                                }
-                            }
-                        }
-                    }
-                },
-                "Component_[4289470494115960939]": {
-                    "$type": "EditorStaticRigidBodyComponent",
-                    "Id": 4289470494115960939
-                },
-                "Component_[4717135159086115019]": {
-                    "$type": "EditorBoxShapeComponent",
-                    "Id": 4717135159086115019,
-                    "ShapeColor": [
-                        1.0,
-                        0.0,
-                        0.0
-                    ],
-                    "BoxShape": {
-                        "Configuration": {
-                            "DrawColor": [
-                                1.0,
-                                0.0,
-                                0.0
-                            ],
-                            "Dimensions": [
-                                0.11999999731779099,
-                                0.11999999731779099,
-                                0.11999999731779099
-                            ]
-                        }
-                    }
-                },
-                "Component_[6394972190778556843]": {
-                    "$type": "EditorPendingCompositionComponent",
-                    "Id": 6394972190778556843
-                },
-                "Component_[8383434837502197399]": {
-                    "$type": "EditorInspectorComponent",
-                    "Id": 8383434837502197399
-                },
-                "Component_[9476603463300257200]": {
-                    "$type": "EditorEntityIconComponent",
-                    "Id": 9476603463300257200
-                }
-            }
-        },
         "Entity_[2534338808675]": {
             "Id": "Entity_[2534338808675]",
             "Name": "Decal",
@@ -4669,10 +4563,7 @@
                 },
                 "Component_[17622040488620010506]": {
                     "$type": "EditorEntitySortComponent",
-                    "Id": 17622040488620010506,
-                    "Child Entity Order": [
-                        "Entity_[207318915465040]"
-                    ]
+                    "Id": 17622040488620010506
                 },
                 "Component_[3266432004800697983]": {
                     "$type": "EditorDisabledCompositionComponent",
