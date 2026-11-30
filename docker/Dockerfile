@@ -18,7 +18,7 @@ ARG O3DE_INSTALL_DIR=/opt/O3DE/26.05
 
 # ROSConDemo Variables
 ARG ROSCON_DEMO_REPO=https://github.com/o3de/ROSConDemo.git
-ARG ROSCON_DEMO_BRANCH=development
+ARG ROSCON_DEMO_BRANCH=main
 ARG ROSCON_DEMO_COMMIT=HEAD
 
 ENV WORKSPACE=/data/workspace
